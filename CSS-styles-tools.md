@@ -1,10 +1,10 @@
 
 ***
-#############################
 
-**# VARIABLES COULEURS **
 
-#############################
+## VARIABLES COULEURS 
+
+
 
 UTILISATION --> background-color: **var(--bg-primary-color)**;
 
@@ -27,13 +27,39 @@ UTILISATION --> background-color: **var(--bg-primary-color)**;
 `}`
 
 ***
-#############################
 
-**#      UTILITAIRES       **
 
-#############################
+## STRUCTURE
 
-## Flex
+**app.jsx**
+
+`<Header/>`
+
+`<section id="content">`
+
+`<MyGames/>`
+
+`<NewGames/>`
+
+`</section>`
+
+`<Footer/>`
+
+`<MobileNav/>`
+
+
+** Header.jsx **
+
+`<Nav/>`
+
+`<HeaderBackground/>`
+
+
+** **Footer.jsx** **
+
+`<footer>`
+
+`</footer>`
 
 
 
